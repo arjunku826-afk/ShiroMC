@@ -2,7 +2,7 @@
   <img src="docs/logo.png" alt="FantasticMC logo" width="120">
 </p>
 
-<h1 align="center">FantasticMC</h1>
+<h1 align="center">ShiroMC</h1>
 
 <p align="center">
   <b>An Android client for Minecraft Bedrock.</b><br>
