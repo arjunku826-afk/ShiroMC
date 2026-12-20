@@ -11,7 +11,7 @@
 
 <p align="center">
   <a href="https://discord.gg/UuWZbeqbTj"><img alt="Join the Discord" src="https://img.shields.io/badge/Discord-Join%20us-5865F2?logo=discord&logoColor=white"></a>
-  <a href="https://arjunku826-afk.github.io/ShiroMC/"><img alt="Website" src="https://img.shields.io/badge/Website-FantasticMC-1E90FF"></a>
+  <a href="https://arjunku826-afk.github.io/ShiroMC/"><img alt="Website" src="https://img.shields.io/badge/Website-ShiroMC-1E90FF"></a>
 </p>
 
 <p align="center">
@@ -23,7 +23,7 @@
 ## Links
 
 - **Discord:** [ShiroMC client ](https://discord.gg/UuWZbeqbTj). Ask questions, report bugs and see news first.
-- **Website:** [FantasticMC site](https://arjunku826-afk.github.io/FantasticMC.github.io).
+- **Website:** [ShiroMzc site](https://arjunku826-afk.github.io/FantasticMC.github.io).
 - **Changelog:** [CHANGELOG.md](CHANGELOG.md)
 
 ## Screenshots
