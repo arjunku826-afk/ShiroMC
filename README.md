@@ -24,7 +24,7 @@ A Minecraft Bedrock client for Android phones and tablets: instances, loaders, H
 
 ---
 
-## Contents
+## Contents ShiroMC
 
 1. [What is ShiroMC](#what-is-shiromc)
 2. [What's new](#whats-new)
